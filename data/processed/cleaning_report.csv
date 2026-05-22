@@ -1,0 +1,14 @@
+ticker,initial_rows,duplicates_removed,nan_filled,outliers_flagged,final_rows
+AAPL,124,0,0,0,124
+Gold,124,0,0,0,124
+GOOGL,124,0,0,0,124
+MSFT,124,0,0,0,124
+NaturalGas,124,0,0,3,124
+NVDA,124,0,0,0,124
+Oil_WTI,124,0,0,0,124
+Silver,124,0,0,0,124
+TSLA,124,0,0,0,124
+USD_EUR,128,0,0,0,128
+USD_GBP,128,0,0,0,128
+USD_JPY,128,0,0,0,128
+USD_VND,128,0,0,0,128
